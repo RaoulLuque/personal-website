@@ -6,7 +6,7 @@ export const courses: Course[] = [
     role: 'Teaching Assistant',
     term: 'Winter 2026/27',
     institution: 'RWTH Aachen University',
-    blurb: 'Exercise sessions and grading for roughly 120 students.',
+    blurb: 'Designing exercises and grading for roughly 160 students.',
     wide: false,
   },
 ];
