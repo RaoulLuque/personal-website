@@ -2,6 +2,25 @@ import type { Paper } from '../lib/types';
 
 export const papers: Paper[] = [
   {
+    title: 'Approximation Algorithms for Graphic Multi-Depot TSP and Graphic Multi-Path TSP',
+    authors: ['Niklas Dahlmeier', 'Raoul Luqué', 'Philipp Pabst', 'Laura Vargas Koch'],
+    venue: 'arXiv preprint',
+    venueHref: 'https://arxiv.org/abs/2610.16893',
+    year: 2026,
+    figure: 'images/approximation_algorithms_for_graphic_multi_depot_tsp_and_graphic_multi_path_tsp.png',
+    figureHref: 'https://arxiv.org/abs/2610.16893',
+    imageBleed: 40,
+    imageBleedTop: 60,
+    imageBleedLeft: 50,
+    imageBleedMinHeight: 300,
+    imageBorder: '#ffffff',
+    imageBleedCenter: true,
+    links: {
+      arxiv: 'https://arxiv.org/abs/2610.16893',
+      pdf: 'https://arxiv.org/pdf/2610.16893',
+    },
+  },
+  {
     title: 'Approximation Algorithms for Graphic Variants of TSP',
     authors: ['Raoul Luqué'],
     venue: 'Supervised by Prof. Laura Vargas Koch, Niklas Dahlmeier and Philipp Pabst',
