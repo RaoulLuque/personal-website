@@ -9,7 +9,7 @@ export const talks: Talk[] = [
     year: 2026,
     note: 'Elevator Pitch',
     links: {
-      slides: 'slides_frico_2026.pdf',
+      slides: 'frico_2026_pitch_talk_slides.pdf',
     },
   },
 ];
