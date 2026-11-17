@@ -2,6 +2,25 @@ import type { Paper } from '../lib/types';
 
 export const papers: Paper[] = [
   {
+    title: 'Path-constrained Packing on Trees',
+    authors: ['Samuel Fiorini', 'Raoul Luqué', 'Philipp Pabst', 'Britta Peis'],
+    venue: 'arXiv preprint',
+    venueHref: 'https://arxiv.org/abs/2611.21120',
+    year: 2026,
+    figure: 'images/research/path_constrained_packing_on_trees.png',
+    figureHref: 'https://arxiv.org/abs/2611.21120',
+    imageBleed: 40,
+    imageBleedTop: 60,
+    imageBleedLeft: 50,
+    imageBleedMinHeight: 300,
+    imageBorder: '#ffffff',
+    imageBleedCenter: true,
+    links: {
+      arxiv: 'https://arxiv.org/abs/2611.21120',
+      pdf: 'https://arxiv.org/pdf/2611.21120',
+    },
+  },
+  {
     title: 'Approximation Algorithms for Graphic Multi-Depot TSP and Graphic Multi-Path TSP',
     authors: ['Niklas Dahlmeier', 'Raoul Luqué', 'Philipp Pabst', 'Laura Vargas Koch'],
     venue: 'arXiv preprint',

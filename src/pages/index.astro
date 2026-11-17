@@ -33,7 +33,6 @@ const cardProps = (e: Project & Course) => ({
 });
 
 const paperProps = (p: Paper) => ({
-  label: p.venue,
   title: p.title,
   image: p.figure,
   href: p.links?.pdf ?? p.links?.arxiv ?? p.links?.project,
@@ -84,9 +83,9 @@ const cvCard = {
 
 const candidates = [
 featurePaper(papers[0], {
-    imageBleed: 70,
+    imageBleed: 80,
     imageBleedTop: 100,
-    imageBleedBottom: 20,
+    imageBleedBottom: 10,
     split: false,
     wide: false,
   }),

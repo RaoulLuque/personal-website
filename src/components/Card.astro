@@ -73,11 +73,9 @@ const bleedTopCss = `min(${imageBleedTop}px, 22%)`;
 const bleedLeftCss = `min(${imageBleedLeft}px, 8%)`;
 const bleedGutterCss = `min(${bleedGutter}px, 16%)`;
 const bleedsToBottom = typeof imageBleedBottom === 'number';
-const bleedAnchorStyle = bleedsToBottom
-  ? `bottom: ${-imageBleedBottom}px`
-  : `--bleed-top: ${bleedTopCss}`;
+const bleedAnchorStyle = `--bleed-top: ${bleedTopCss}`;
 const bleedAnchorClass = bleedsToBottom
-  ? ''
+  ? 'bottom-0 [top:var(--bleed-top)]'
   : 'top-10 bottom-0 flex justify-center [align-items:safe_center] sm:block sm:bottom-auto sm:[top:var(--bleed-top)]';
 
 const isExternal = (url?: string) => !!url && /^https?:/.test(url);
@@ -92,7 +90,15 @@ const imageBorderStyle = imageBorder
   ? `border: ${imageBorderWidth}px solid ${imageBorder}; border-radius: ${imageBorderRadius}px`
   : undefined;
 
-const bleedImgStyle = [`width: ${imageBleed}%`, imageBorderStyle]
+// Bleeding to the bottom sizes the image by the card's height, so it keeps filling the card when a
+// tall viewport stretches the row: imageBleed caps its width (%), and imageBleedBottom is the share
+// of its own height (%) hidden below the card's edge.
+const bleedImgStyle = [
+  bleedsToBottom
+    ? `max-width: ${imageBleed}%; max-height: calc(100% * 100 / ${100 - imageBleedBottom}); translate: 0 ${imageBleedBottom}%`
+    : `width: ${imageBleed}%`,
+  imageBorderStyle,
+]
   .filter(Boolean)
   .join('; ');
 
@@ -270,7 +276,7 @@ const iconClass =
               style={bleedImgStyle}
               class:list={[
                 'mx-auto block h-auto transition-transform touch:duration-500 touch:pressed:delay-75 touch:pressed:duration-375 group-hover:scale-105 touch:pressed:scale-110',
-                bleedsToBottom ? 'origin-bottom' : 'origin-top',
+                bleedsToBottom ? 'absolute inset-x-0 bottom-0 origin-bottom' : 'origin-top',
               ]}
             />
           </a>
