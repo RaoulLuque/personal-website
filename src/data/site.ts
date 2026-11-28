@@ -9,7 +9,7 @@ export const site = {
     'Personal site of Raoul Luque, PhD student at RWTH Aachen University.',
   links: [
     { label: 'GitHub', href: 'https://github.com/raoulluque' },
-    { label: 'Scholar', href: 'https://scholar.google.com/' },
+    { label: 'Scholar', href: 'https://scholar.google.com/citations?hl=en&user=nGMKEl8AAAAJ' },
     { label: 'Email', href: `mailto:${email}` },
   ],
 } as const;
